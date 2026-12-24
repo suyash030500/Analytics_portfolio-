@@ -1,0 +1,21 @@
+[
+  {
+    "slug": "portfolio-01-retail-cancellations",
+    "title": "Retail cancellation audit",
+    "summary": "Identifies operational and financial priorities by ranking cancelled merchandise by volume and recorded value.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Power BI guide",
+      "Data quality"
+    ],
+    "roles": [
+      "Operations",
+      "Finance",
+      "Reporting"
+    ],
+    "date": "2026-12-24",
+    "result": "139 cancelled units; £2,843 recorded value; nine data checks passed.",
+    "method": "Seeded synthetic data; no actual company transactions."
+  }
+]
