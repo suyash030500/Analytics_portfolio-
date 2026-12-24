@@ -1,0 +1,94 @@
+{
+  "totals": {
+    "included_lines": 49,
+    "distinct_cancelled_invoices": 49,
+    "cancelled_units": 139,
+    "recorded_value_cents": 284300
+  },
+  "products": [
+    {
+      "stock_code": "A200",
+      "description": "Canvas tote",
+      "lines": 18,
+      "cancelled_units": 41,
+      "recorded_value_cents": 32800
+    },
+    {
+      "stock_code": "A100",
+      "description": "Steel bottle",
+      "lines": 12,
+      "cancelled_units": 39,
+      "recorded_value_cents": 70200
+    },
+    {
+      "stock_code": "A500",
+      "description": "Travel mug",
+      "lines": 4,
+      "cancelled_units": 23,
+      "recorded_value_cents": 55200
+    },
+    {
+      "stock_code": "A300",
+      "description": "Desk lamp",
+      "lines": 6,
+      "cancelled_units": 17,
+      "recorded_value_cents": 83300
+    },
+    {
+      "stock_code": "A600",
+      "description": "Storage box",
+      "lines": 4,
+      "cancelled_units": 10,
+      "recorded_value_cents": 32000
+    },
+    {
+      "stock_code": "A400",
+      "description": "Notebook pack",
+      "lines": 5,
+      "cancelled_units": 9,
+      "recorded_value_cents": 10800
+    }
+  ],
+  "audit": [
+    {
+      "category": "included",
+      "lines": 49
+    },
+    {
+      "category": "invalid_cancellation",
+      "lines": 2
+    },
+    {
+      "category": "non_merchandise",
+      "lines": 1
+    },
+    {
+      "category": "other",
+      "lines": 240
+    },
+    {
+      "category": "unflagged_negative",
+      "lines": 1
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "lines": 12,
+      "cancelled_units": 31,
+      "recorded_value_cents": 65400
+    },
+    {
+      "month": "2026-02",
+      "lines": 23,
+      "cancelled_units": 65,
+      "recorded_value_cents": 97100
+    },
+    {
+      "month": "2026-03",
+      "lines": 14,
+      "cancelled_units": 43,
+      "recorded_value_cents": 121800
+    }
+  ]
+}
