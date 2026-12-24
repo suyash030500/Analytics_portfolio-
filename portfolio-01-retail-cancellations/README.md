@@ -32,3 +32,7 @@ See [POWER_BI.md](POWER_BI.md) for reproducing the visuals using the CSV and DAX
 - 49 included invoice IDs; 139 cancelled merchandise units; £2,843.00 recorded value.
 - Volume leader: Canvas tote (41 units). Value leader: Desk lamp (£833.00).
 - All nine reconciliation and edge-case checks pass on the supplied sample.
+
+## Interactive notebook
+
+[View the executed companion notebook on Kaggle](https://www.kaggle.com/code/suyash54/retail-cancellation-audit-operations-analytics).
